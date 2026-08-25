@@ -18,10 +18,10 @@
     "url": "https://github.com/Rashidkotey/coderco-custom/issues"
   },
   "homepage": "https://github.com/Rashidkotey/coderco-custom#readme",
-  "dependencies": {
-    "@actions/core": "^3.0.1"
-  },
   "devDependencies": {
     "@vercel/ncc": "^0.44.1"
+  },
+  "dependencies": {
+    "@actions/core": "^1.11.1"
   }
 }
